@@ -24,7 +24,7 @@ const Navbar = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-3">
             <img 
-              src="/lovable-uploads/518cfd86-ca43-43d0-a1a5-d8b2783d068f.png" 
+              src="/lovable-uploads/a111d76c-acaa-4c9f-9633-8675e6d499ea.png" 
               alt="Cortexa Digital Logo" 
               className="h-8 w-8"
             />
