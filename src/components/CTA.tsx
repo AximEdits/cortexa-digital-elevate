@@ -1,0 +1,52 @@
+import { Button } from "@/components/ui/button";
+import { ArrowRight, Calendar, MessageCircle } from "lucide-react";
+
+const CTA = () => {
+  return (
+    <section className="py-24 bg-gradient-hero relative overflow-hidden">
+      {/* Background Elements */}
+      <div className="absolute inset-0 bg-primary/95"></div>
+      <div className="absolute top-10 left-10 w-32 h-32 bg-white/10 rounded-full blur-3xl"></div>
+      <div className="absolute bottom-10 right-10 w-48 h-48 bg-white/5 rounded-full blur-3xl"></div>
+      
+      <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+          Ready to Elevate Your Brand?
+        </h2>
+        <p className="text-xl text-white/90 mb-8 leading-relaxed max-w-2xl mx-auto">
+          Let's discuss how we can help you achieve your marketing goals. 
+          Schedule a free strategy session and discover what's possible.
+        </p>
+        
+        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <Button 
+            variant="secondary" 
+            size="lg" 
+            className="group bg-white text-primary hover:bg-white/90"
+          >
+            <Calendar className="mr-2 h-5 w-5" />
+            Book Strategy Call
+            <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
+          </Button>
+          
+          <Button 
+            variant="outline" 
+            size="lg" 
+            className="group border-white/30 text-white hover:bg-white/10 hover:border-white/50"
+          >
+            <MessageCircle className="mr-2 h-5 w-5" />
+            Get Free Quote
+          </Button>
+        </div>
+        
+        <div className="mt-8 text-white/80 text-sm">
+          <p>✓ Free 30-minute strategy session</p>
+          <p>✓ Custom marketing audit included</p>
+          <p>✓ No obligation, just insights</p>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default CTA;
