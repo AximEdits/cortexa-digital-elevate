@@ -40,7 +40,7 @@ const Footer = () => {
           <div className="lg:col-span-1">
             <div className="flex items-center space-x-3 mb-6">
               <img 
-                src="/lovable-uploads/518cfd86-ca43-43d0-a1a5-d8b2783d068f.png" 
+                src="/lovable-uploads/7ecf96e9-c6b0-418b-9d3c-549562cc2cfc.png" 
                 alt="Cortexa Digital Logo" 
                 className="h-8 w-8"
               />
