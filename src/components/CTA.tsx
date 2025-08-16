@@ -38,11 +38,38 @@ const CTA = () => {
           <Button 
             variant="outline" 
             size="lg" 
-            className="group border-white/30 text-primary hover:bg-white/10 hover:border-white/50"
+            className="group border-white/30 text-white hover:bg-white/10 hover:border-white/50"
           >
             <MessageCircle className="mr-2 h-5 w-5" />
             Get Free Quote
           </Button>
+        </div>
+        
+        {/* Trust Badges */}
+        <div className="mt-8 mb-6">
+          <p className="text-white/70 text-sm mb-4">Trusted by 200+ businesses worldwide</p>
+          <div className="flex flex-wrap justify-center items-center gap-6">
+            <div className="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-full">
+              <div className="w-6 h-6 bg-white/20 rounded-full flex items-center justify-center">
+                <span className="text-white text-xs font-bold">★</span>
+              </div>
+              <span className="text-white/90 text-sm font-medium">Clutch 5.0★</span>
+            </div>
+            
+            <div className="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-full">
+              <div className="w-6 h-6 bg-white/20 rounded-full flex items-center justify-center">
+                <span className="text-white text-xs font-bold">G</span>
+              </div>
+              <span className="text-white/90 text-sm font-medium">Google Partner</span>
+            </div>
+            
+            <div className="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-full">
+              <div className="w-6 h-6 bg-white/20 rounded-full flex items-center justify-center">
+                <span className="text-white text-xs font-bold">✓</span>
+              </div>
+              <span className="text-white/90 text-sm font-medium">500+ Reviews</span>
+            </div>
+          </div>
         </div>
         
         <div className="mt-8 text-white/80 text-sm">
