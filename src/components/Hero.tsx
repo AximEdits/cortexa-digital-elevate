@@ -28,7 +28,7 @@ const Hero = () => {
               <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
             </Button>
             
-            <Button variant="ghost" size="lg" className="group">
+            <Button variant="outline" size="lg" className="group">
               <Play className="mr-2 h-5 w-5" />
               Watch Our Story
             </Button>
