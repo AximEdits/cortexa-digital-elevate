@@ -6,16 +6,22 @@ const CTA = () => {
     <section className="py-24 bg-gradient-hero relative overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0 bg-primary/95"></div>
-      <div className="absolute top-10 left-10 w-32 h-32 bg-white/10 rounded-full blur-3xl"></div>
-      <div className="absolute bottom-10 right-10 w-48 h-48 bg-white/5 rounded-full blur-3xl"></div>
+      
+      {/* Abstract Background Shapes */}
+      <div className="absolute top-10 left-10 w-32 h-32 bg-white/10 rounded-full blur-3xl animate-pulse"></div>
+      <div className="absolute bottom-10 right-10 w-48 h-48 bg-white/5 rounded-full blur-3xl animate-pulse delay-1000"></div>
+      <div className="absolute top-1/2 left-1/4 w-24 h-24 bg-white/8 rounded-full blur-2xl animate-pulse delay-500"></div>
+      <div className="absolute bottom-1/3 right-1/3 w-40 h-40 bg-white/6 rounded-full blur-3xl animate-pulse delay-700"></div>
+      
+      {/* Gradient Overlay */}
+      <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-transparent to-primary/30"></div>
       
       <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-          Ready to Elevate Your Brand?
+          Let's Build Your Brand's Next Big Win.
         </h2>
-        <p className="text-xl text-white/90 mb-8 leading-relaxed max-w-2xl mx-auto">
-          Let's discuss how we can help you achieve your marketing goals. 
-          Schedule a free strategy session and discover what's possible.
+        <p className="text-xl text-white/90 mb-8 leading-relaxed max-w-3xl mx-auto">
+          Schedule a free 30-minute strategy call and discover how we can help grow your business with data, design, and digital performance.
         </p>
         
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
