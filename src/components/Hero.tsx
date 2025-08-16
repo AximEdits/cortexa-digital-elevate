@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Play, Briefcase, Smile, TrendingUp, Clock } from "lucide-react";
 import { useCountUp } from "@/hooks/useCountUp";
+import FlowFieldAnimation from "./FlowFieldAnimation";
 
 const Hero = () => {
   const projectsCounter = useCountUp({ end: 200 });
@@ -12,6 +13,7 @@ const Hero = () => {
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0 bg-gradient-subtle"></div>
+      <FlowFieldAnimation />
       <div className="absolute top-20 left-10 w-32 h-32 bg-brand-primary/10 rounded-full blur-3xl animate-pulse"></div>
       <div className="absolute bottom-20 right-10 w-48 h-48 bg-electric-blue/10 rounded-full blur-3xl animate-pulse delay-1000"></div>
       
