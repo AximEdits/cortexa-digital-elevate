@@ -55,11 +55,11 @@ const ServicesOverview = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
-            Full-Service Digital Excellence
+            Comprehensive Digital Solutions That Deliver Results
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            From strategy to execution, we provide end-to-end marketing solutions 
-            that drive real business growth and measurable results.
+            From brand strategy to performance marketing, we provide everything you need 
+            to grow, scale, and succeed in the digital era.
           </p>
         </div>
 
