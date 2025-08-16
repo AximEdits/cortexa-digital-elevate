@@ -1,7 +1,13 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Play } from "lucide-react";
+import { ArrowRight, Play, Briefcase, Smile, TrendingUp, Clock } from "lucide-react";
+import { useCountUp } from "@/hooks/useCountUp";
 
 const Hero = () => {
+  const projectsCounter = useCountUp({ end: 200 });
+  const clientsCounter = useCountUp({ end: 50 });
+  const roiCounter = useCountUp({ end: 300 });
+  const supportCounter = useCountUp({ end: 24 });
+
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Elements */}
@@ -36,21 +42,33 @@ const Hero = () => {
           
           {/* Stats */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
-            <div className="animate-scale-in" style={{ animationDelay: "0.2s" }}>
-              <div className="text-3xl md:text-4xl font-bold text-foreground">200+</div>
-              <div className="text-sm text-muted-foreground">Projects Delivered</div>
+            <div ref={projectsCounter.ref} className="animate-scale-in" style={{ animationDelay: "0.2s" }}>
+              <div className="flex flex-col items-center mb-2">
+                <Briefcase className="h-8 w-8 text-brand-primary mb-2" />
+                <div className="text-3xl md:text-4xl font-bold text-foreground">{projectsCounter.count}+</div>
+                <div className="text-sm text-muted-foreground">Projects Delivered</div>
+              </div>
             </div>
-            <div className="animate-scale-in" style={{ animationDelay: "0.3s" }}>
-              <div className="text-3xl md:text-4xl font-bold text-foreground">50+</div>
-              <div className="text-sm text-muted-foreground">Happy Clients</div>
+            <div ref={clientsCounter.ref} className="animate-scale-in" style={{ animationDelay: "0.3s" }}>
+              <div className="flex flex-col items-center mb-2">
+                <Smile className="h-8 w-8 text-brand-primary mb-2" />
+                <div className="text-3xl md:text-4xl font-bold text-foreground">{clientsCounter.count}+</div>
+                <div className="text-sm text-muted-foreground">Happy Clients</div>
+              </div>
             </div>
-            <div className="animate-scale-in" style={{ animationDelay: "0.4s" }}>
-              <div className="text-3xl md:text-4xl font-bold text-foreground">300%</div>
-              <div className="text-sm text-muted-foreground">Avg. ROI Increase</div>
+            <div ref={roiCounter.ref} className="animate-scale-in" style={{ animationDelay: "0.4s" }}>
+              <div className="flex flex-col items-center mb-2">
+                <TrendingUp className="h-8 w-8 text-brand-primary mb-2" />
+                <div className="text-3xl md:text-4xl font-bold text-foreground">{roiCounter.count}%</div>
+                <div className="text-sm text-muted-foreground">Avg. ROI Increase</div>
+              </div>
             </div>
-            <div className="animate-scale-in" style={{ animationDelay: "0.5s" }}>
-              <div className="text-3xl md:text-4xl font-bold text-foreground">24/7</div>
-              <div className="text-sm text-muted-foreground">Support Available</div>
+            <div ref={supportCounter.ref} className="animate-scale-in" style={{ animationDelay: "0.5s" }}>
+              <div className="flex flex-col items-center mb-2">
+                <Clock className="h-8 w-8 text-brand-primary mb-2" />
+                <div className="text-3xl md:text-4xl font-bold text-foreground">{supportCounter.count}/7</div>
+                <div className="text-sm text-muted-foreground">Support Available</div>
+              </div>
             </div>
           </div>
         </div>
