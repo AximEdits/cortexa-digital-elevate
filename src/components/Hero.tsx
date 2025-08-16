@@ -10,7 +10,7 @@ const Hero = () => {
   const supportCounter = useCountUp({ end: 24 });
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-24">
       {/* Background Elements */}
       <div className="absolute inset-0 bg-gradient-subtle"></div>
       <FlowFieldAnimation />
