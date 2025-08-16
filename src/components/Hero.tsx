@@ -19,8 +19,7 @@ const Hero = () => {
           </h1>
           
           <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto mb-8 leading-relaxed">
-            We help ambitious brands scale through creativity, data, and technology. 
-            Your digital growth partner for the modern era.
+            We help ambitious brands grow faster with data-driven marketing, world-class design, and cutting-edge technology.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
