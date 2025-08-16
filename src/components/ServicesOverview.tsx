@@ -1,49 +1,49 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { 
-  Palette, 
-  Code, 
-  Search, 
-  Share2, 
-  PenTool, 
-  BarChart3,
+  Paintbrush2, 
+  Monitor, 
+  SearchCheck, 
+  MessageCircle, 
+  Edit3, 
+  TrendingUp,
   ArrowRight 
 } from "lucide-react";
 
 const ServicesOverview = () => {
   const services = [
     {
-      icon: Palette,
+      icon: Paintbrush2,
       title: "Branding & Creative",
       description: "Strategic brand positioning, visual identity design, and creative content that resonates with your audience.",
       features: ["Brand Strategy", "Logo Design", "Visual Identity", "Creative Content"]
     },
     {
-      icon: Code,
+      icon: Monitor,
       title: "Web & Digital Development",
       description: "Custom websites, landing pages, and digital experiences built for performance and conversion.",
       features: ["Website Design", "Custom Development", "UX/UI Design", "Maintenance & Support"]
     },
     {
-      icon: Search,
+      icon: SearchCheck,
       title: "Search & Visibility",
       description: "Comprehensive SEO strategies and paid advertising to maximize your online visibility and reach.",
       features: ["Technical SEO", "Link Building", "Google Ads", "Local SEO"]
     },
     {
-      icon: Share2,
+      icon: MessageCircle,
       title: "Social Media Marketing",
       description: "Strategic social media management and advertising across all major platforms to build your community.",
       features: ["Social Strategy", "Content Creation", "Paid Advertising", "Influencer Marketing"]
     },
     {
-      icon: PenTool,
+      icon: Edit3,
       title: "Content & Communications",
       description: "Compelling content marketing and copywriting that tells your brand story and drives engagement.",
       features: ["Content Marketing", "Copywriting", "Email Campaigns", "Video Marketing"]
     },
     {
-      icon: BarChart3,
+      icon: TrendingUp,
       title: "Analytics & Conversion",
       description: "Data-driven optimization and conversion strategies to maximize your marketing ROI and performance.",
       features: ["CRO", "Web Analytics", "A/B Testing", "Marketing Automation"]
@@ -73,8 +73,8 @@ const ServicesOverview = () => {
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 <CardHeader>
-                  <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
-                    <IconComponent className="h-6 w-6 text-primary" />
+                  <div className="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-all duration-300">
+                    <IconComponent className="h-8 w-8 text-primary" strokeWidth={1.5} />
                   </div>
                   <CardTitle className="text-xl font-bold">{service.title}</CardTitle>
                   <CardDescription className="text-muted-foreground">
